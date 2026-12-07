@@ -18,8 +18,6 @@ on_chroot << EOF
 	raspi-config nonint do_boot_behaviour B2
 EOF
 	echo -n "Configuring RetroPie : "
-		cp -r files/pix "${ROOTFS_DIR}/usr/share/plymouth/themes/"
-		cp files/plymouthd.conf "${ROOTFS_DIR}/etc/plymouth/"
 		cp files/es_systems.cfg "${ROOTFS_DIR}/etc/emulationstation/es_systems.cfg"
 		cp files/es_input.cfg "${ROOTFS_DIR}/opt/retropie/configs/all/emulationstation/es_input.cfg"
 		cp files/es_settings.cfg "${ROOTFS_DIR}/opt/retropie/configs/all/emulationstation/es_settings.cfg"

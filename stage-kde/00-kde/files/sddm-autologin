@@ -1,0 +1,7 @@
+#!/bin/sh
+
+if [ "$AUTOLOGIN" = yes ]; then
+	printf '[Autologin]\nUser=%s\nSession=plasmax11\n' "$USERNAME" > /etc/sddm.conf.d/autologin.conf
+else
+	rm -f /etc/sddm.conf.d/autologin.conf
+fi

@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=clockworkpi
+Description=ClockworkPi Splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/clockworkpi
+ScriptFile=/usr/share/plymouth/themes/clockworkpi/clockworkpi.script

@@ -43,6 +43,7 @@ dtparam=audio=on
 dtoverlay=audremap,pins_12_13
 dtoverlay=dwc2,dr_mode=host
 dtparam=ant2
+auto_initramfs=1
 
 
 ##only edit the section of the pi you have, other section will be ignored.

@@ -1,0 +1,4 @@
+#!/bin/sh
+
+grep -rlZ "/home/pi/" /opt/retropie/configs 2>/dev/null | xargs -0 -r sed -i "s#/home/pi/#/home/$USERNAME/#g"
+exit 0

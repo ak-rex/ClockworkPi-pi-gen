@@ -1,0 +1,16 @@
+#!/bin/sh -e
+
+version="$1"
+initrd="$2"
+
+case "$version" in
+	*-16k+) target=/boot/firmware/initramfs_2712 ;;
+	*-v8+) target=/boot/firmware/initramfs8 ;;
+	*) exit 0 ;;
+esac
+
+[ -d /boot/firmware ] || exit 0
+cp "$initrd" "$target"
+sync -f "$target" || true
+
+exit 0

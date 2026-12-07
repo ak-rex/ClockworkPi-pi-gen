@@ -4,3 +4,6 @@ brightnessctl
 fonts-nanum
 fonts-baekmuk
 fonts-unfonts-core
+firstboot-wizard
+plymouth
+plymouth-themes

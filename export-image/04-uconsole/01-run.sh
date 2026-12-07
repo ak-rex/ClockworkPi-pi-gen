@@ -51,7 +51,7 @@
 	fi
 
 	echo -n "Configuring SDDM: "
-	if [[ -d "${ROOTFS_DIR}/etc/" ]]; then
+	if [[ -x "${ROOTFS_DIR}/usr/bin/sddm" ]]; then
 			mkdir -p "${ROOTFS_DIR}/etc/sddm.conf.d"
 			touch "${ROOTFS_DIR}/etc/sddm.conf.d/autologin.conf"
 			touch "${ROOTFS_DIR}/etc/sddm.conf.d/rotation.conf"
@@ -63,9 +63,7 @@
 			echo "DisplayCommand=/usr/local/bin/sddm-rotate" >>"${ROOTFS_DIR}/etc/sddm.conf.d/rotation.conf"
 			echo "[General]" > "${ROOTFS_DIR}/etc/sddm.conf.d/display.conf"
 			echo "DisplayServer=x11" >> "${ROOTFS_DIR}/etc/sddm.conf.d/display.conf"
-			cp -r files/sddm/sddm-rotate "${ROOTFS_DIR}/usr/local/bin/sddm-rotate"
-			cp -r files/sddm/run-piwiz-once "${ROOTFS_DIR}/usr/local/bin/sddm-rotate"
-			cp -r files/sddm/.* "${ROOTFS_DIR}/etc/skel/"
+			install -m 755 files/sddm/sddm-rotate "${ROOTFS_DIR}/usr/local/bin/sddm-rotate"
 #on_chroot <<EOF
 #	systemctl mask userconf-pi.service
 #EOF
@@ -90,17 +88,21 @@
 			cp -r files/RetroPie/.* "$d/"
 			cp -r files/RetroPie/RetroPie "$d/"
 			chown -R 1000:1000 "${ROOTFS_DIR}/opt/retropie/configs"
-			sed -i '1s/$/ splash plymouth.ignore-serial-consoles/' "${ROOTFS_DIR}/boot/firmware/cmdline.txt"
 		done
 			echo "Done"
 	else
 			echo "Skipped"
 	fi
 
+	echo -n "Configuring Splash: "
+		cp -r files/plymouth/clockworkpi "${ROOTFS_DIR}/usr/share/plymouth/themes/"
+		install -m 644 files/plymouth/plymouthd.conf "${ROOTFS_DIR}/etc/plymouth/plymouthd.conf"
+		echo "Done"
+
 	echo -n "Configuring X11 Screen Rotation: "
-	if [[ -d "${ROOTFS_DIR}/etc/X11" ]]; then
-			echo "xrandr --output DSI-1 --transform 270" > "${ROOTFS_DIR}/etc/X11/Xsession.d/100custom_xrandr"
-			echo "xrandr --output DSI-2 --transform 270" >> "${ROOTFS_DIR}/etc/X11/Xsession.d/100custom_xrandr"
+	if [[ -d "${ROOTFS_DIR}/etc/X11/Xsession.d" ]]; then
+			echo "xrandr --output DSI-1 --rotate right 2>/dev/null || true" > "${ROOTFS_DIR}/etc/X11/Xsession.d/100custom_xrandr"
+			echo "xrandr --output DSI-2 --rotate right 2>/dev/null || true" >> "${ROOTFS_DIR}/etc/X11/Xsession.d/100custom_xrandr"
 			echo "Done"
 	else
 			echo "Skipped"
