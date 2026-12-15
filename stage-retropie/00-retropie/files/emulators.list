@@ -1,0 +1,69 @@
+amstradcpc lr-caprice32 lr-caprice32/cap32_libretro.so
+arcade lr-fbneo lr-fbneo/fbneo_libretro.so
+arcade lr-fbneo-neocd lr-fbneo/fbneo_libretro.so --subsystem neocd
+arcade lr-mame2003 lr-mame2003/mame2003_libretro.so
+atari2600 lr-stella2014 lr-stella2014/stella2014_libretro.so
+atari2600 lr-fbneo-a26 lr-fbneo/fbneo_libretro.so --subsystem a26
+atari5200 lr-atari800 lr-atari800/atari800_libretro.so
+atari7800 lr-prosystem lr-prosystem/prosystem_libretro.so
+atari800 lr-atari800 lr-atari800/atari800_libretro.so
+atarilynx lr-handy lr-handy/handy_libretro.so
+channelf lr-fbneo-chf lr-fbneo/fbneo_libretro.so --subsystem chf
+coleco lr-bluemsx lr-bluemsx/bluemsx_libretro.so
+coleco lr-fbneo-cv lr-fbneo/fbneo_libretro.so --subsystem cv
+fba lr-fbneo lr-fbneo/fbneo_libretro.so
+fba lr-fbneo-neocd lr-fbneo/fbneo_libretro.so --subsystem neocd
+fds lr-nestopia lr-nestopia/nestopia_libretro.so
+fds lr-fceumm lr-fceumm/fceumm_libretro.so
+fds lr-fbneo-fds lr-fbneo/fbneo_libretro.so --subsystem fds
+gamegear lr-genesis-plus-gx lr-genesis-plus-gx/genesis_plus_gx_libretro.so
+gamegear lr-fbneo-gg lr-fbneo/fbneo_libretro.so --subsystem gg
+gb lr-gambatte lr-gambatte/gambatte_libretro.so
+gb lr-mgba lr-mgba/mgba_libretro.so
+gba lr-mgba lr-mgba/mgba_libretro.so
+gba lr-gpsp lr-gpsp/gpsp_libretro.so
+gba lr-vba-next lr-vba-next/vba_next_libretro.so
+gba lr-fbneo-gba lr-fbneo/fbneo_libretro.so --subsystem gba
+gbc lr-gambatte lr-gambatte/gambatte_libretro.so
+gbc lr-mgba lr-mgba/mgba_libretro.so
+mame-libretro lr-mame2003 lr-mame2003/mame2003_libretro.so
+mastersystem lr-genesis-plus-gx lr-genesis-plus-gx/genesis_plus_gx_libretro.so
+mastersystem lr-picodrive lr-picodrive/picodrive_libretro.so
+mastersystem lr-fbneo-sms lr-fbneo/fbneo_libretro.so --subsystem sms
+megadrive lr-genesis-plus-gx lr-genesis-plus-gx/genesis_plus_gx_libretro.so
+megadrive lr-picodrive lr-picodrive/picodrive_libretro.so
+megadrive lr-fbneo-md lr-fbneo/fbneo_libretro.so --subsystem md
+msx lr-bluemsx lr-bluemsx/bluemsx_libretro.so
+msx lr-fbneo-msx lr-fbneo/fbneo_libretro.so --subsystem msx
+n64 lr-mupen64plus-next lr-mupen64plus-next/mupen64plus_next_libretro.so
+neogeo lr-fbneo lr-fbneo/fbneo_libretro.so
+neogeo lr-fbneo-neocd lr-fbneo/fbneo_libretro.so --subsystem neocd
+nes lr-fceumm lr-fceumm/fceumm_libretro.so
+nes lr-nestopia lr-nestopia/nestopia_libretro.so
+nes lr-fbneo-nes lr-fbneo/fbneo_libretro.so --subsystem nes
+ngp lr-beetle-ngp lr-beetle-ngp/mednafen_ngp_libretro.so
+ngp lr-fbneo-ngp lr-fbneo/fbneo_libretro.so --subsystem ngp
+ngpc lr-beetle-ngp lr-beetle-ngp/mednafen_ngp_libretro.so
+ngpc lr-fbneo-ngpc lr-fbneo/fbneo_libretro.so --subsystem ngp
+pcengine lr-beetle-pce-fast lr-beetle-pce-fast/mednafen_pce_fast_libretro.so
+pcengine lr-beetle-supergrafx lr-beetle-supergrafx/mednafen_supergrafx_libretro.so
+pcengine lr-fbneo-pce lr-fbneo/fbneo_libretro.so --subsystem pce
+pcengine lr-fbneo-pcecd lr-fbneo/fbneo_libretro.so --subsystem pcecd
+pcengine lr-fbneo-sgx lr-fbneo/fbneo_libretro.so --subsystem sgx
+pcengine lr-fbneo-tg lr-fbneo/fbneo_libretro.so --subsystem tg
+psp lr-ppsspp lr-ppsspp/ppsspp_libretro.so
+psx lr-pcsx-rearmed lr-pcsx-rearmed/pcsx_rearmed_libretro.so
+sega32x lr-picodrive lr-picodrive/picodrive_libretro.so
+sega32x lr-fbneo-s32x lr-fbneo/fbneo_libretro.so --subsystem s32x
+segacd lr-genesis-plus-gx lr-genesis-plus-gx/genesis_plus_gx_libretro.so
+segacd lr-picodrive lr-picodrive/picodrive_libretro.so
+segacd lr-fbneo-segacd lr-fbneo/fbneo_libretro.so --subsystem segacd
+sg-1000 lr-genesis-plus-gx lr-genesis-plus-gx/genesis_plus_gx_libretro.so
+sg-1000 lr-fbneo-sg1k lr-fbneo/fbneo_libretro.so --subsystem sg1k
+snes lr-snes9x lr-snes9x/snes9x_libretro.so
+snes lr-snes9x2010 lr-snes9x2010/snes9x2010_libretro.so
+snes lr-snes9x2005 lr-snes9x2005/snes9x2005_libretro.so
+snes lr-fbneo-snes lr-fbneo/fbneo_libretro.so --subsystem snes
+vectrex lr-vecx lr-vecx/vecx_libretro.so
+zxspectrum lr-fuse lr-fuse/fuse_libretro.so
+zxspectrum lr-fbneo-spec lr-fbneo/fbneo_libretro.so --subsystem spec

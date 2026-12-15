@@ -1,0 +1,21 @@
+#!/bin/bash
+
+if [[ $(id -u) -eq 0 ]]; then
+    echo "emulationstation should not be run as root. If you used 'sudo emulationstation' please run without sudo."
+    exit 1
+fi
+
+if [[ "$WAYLAND_DISPLAY" == wayland* ]]; then
+    [[ "$XDG_CURRENT_DESKTOP" == *GNOME ]] || export SDL_VIDEODRIVER=wayland
+fi
+
+TTY=$(tty)
+export TTY="${TTY:8:1}"
+
+clear
+tput civis
+/opt/retropie/supplementary/emulationstation/emulationstation.sh "$@"
+if [[ $? -eq 139 ]]; then
+    dialog --cr-wrap --no-collapse --msgbox "Emulation Station crashed!\n\nCheck your rom file/folder permissions, or switch back to the carbon theme." 20 60 >/dev/tty
+fi
+tput cnorm

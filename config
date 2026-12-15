@@ -1,9 +1,9 @@
-IMG_NAME="ClockworkPi-Trixie"
+IMG_NAME="ClockworkPi-Debian-13-Trixie"
 RELEASE="trixie"
 DEPLOY_COMPRESSION="none"
 TARGET_HOSTNAME="clockworkpi"
 FIRST_USER_NAME="pi"
 FIRST_USER_PASS="clockworkpi"         				# your password
 ENABLE_SSH=0
-STAGE_LIST="stage0 stage1 stage2 stage3 stage4 stage-kde"	# Lite, Labwc, KDE Builds
-#STAGE_LIST="stage0 stage1 stage2 stage-retropie"		# RetroPie Build
+#STAGE_LIST="stage0 stage1 stage2 stage3 stage4 stage-kde stage-retropie"	# Lite, Labwc, KDE, RetroPie Builds
+STAGE_LIST="stage0 stage1 stage2 stage-retropie"		#  Build
