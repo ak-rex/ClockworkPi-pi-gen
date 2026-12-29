@@ -6,4 +6,3 @@ FIRST_USER_NAME="pi"
 FIRST_USER_PASS="clockworkpi"         				# your password
 ENABLE_SSH=0
 STAGE_LIST="stage0 stage1 stage2 stage3 stage4 stage-kde stage-aio stage-retropie"	# Lite, Labwc, KDE, AIO, RetroPie Builds
-#STAGE_LIST="stage0 stage1 stage2 stage-aio"		#  Build
